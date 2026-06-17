@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Razas de Perros</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1> Catálogo de Razas de Perros</h1>
+    <p>Explora razas y sus fotografías usando la Dog CEO API</p>
+  </header>
+
+  <!-- ÁREA DE BÚSQUEDA / SELECCIÓN -->
+  <section class="busqueda">
+    <h2>Busca una raza</h2>
+    <div class="controles">
+      <input type="text" id="inputRaza" placeholder="Escribe una raza (ej: beagle)" />
+      <button id="btnBuscar">Buscar imágenes</button>
+      <button id="btnAleatoria">Imagen aleatoria</button>
+      <button id="btnVerLista">Ver lista de razas</button>
+    </div>
+  </section>
+
+  <!-- MENSAJE DE ERROR -->
+  <div id="mensajeError" class="error" style="display:none;"></div>
+
+  <!-- LISTA DE RAZAS -->
+  <section id="seccionLista" style="display:none;">
+    <div class="lista-header">
+      <h2>Lista de todas las razas</h2>
+      <button id="btnCerrarLista">✕ Cerrar</button>
+    </div>
+    <div id="listaRazas" class="lista-razas"></div>
+  </section>
+
+  <!-- SECCIÓN DE RESULTADOS -->
+  <section class="resultados">
+    <div id="infoRaza" class="info-raza" style="display:none;">
+      <h2 id="tituloRaza"></h2>
+      <p id="cantidadImagenes"></p>
+    </div>
+    <div id="galeria" class="galeria"></div>
+  </section>
+
+  <script src="js/apps.js"></script>
+</body>
+</html>
